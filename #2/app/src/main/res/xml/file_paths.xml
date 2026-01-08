@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- App-specific external storage directory -->
+    <external-path
+        name="downloads"
+        path="." />
+    
+    <!-- Cache directory for temporary files -->
+    <cache-path
+        name="cache"
+        path="." />
+    
+    <!-- External cache for sharing -->
+    <external-cache-path
+        name="external_cache"
+        path="." />
+    
+    <!-- Media files directory -->
+    <external-files-path
+        name="media"
+        path="Movies/" />
+</paths>

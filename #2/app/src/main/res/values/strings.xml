@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Anti-Gravity</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_browser">Browse</string>
+    <string name="nav_downloads">Downloads</string>
+    <string name="nav_profile">Profile</string>
+    
+    <!-- Common Actions -->
+    <string name="action_download">Download</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_share">Share</string>
+    <string name="action_save">Save</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_search">Search</string>
+    
+    <!-- Errors -->
+    <string name="error_no_internet">No internet connection</string>
+    <string name="error_download_failed">Download failed</string>
+    <string name="error_unknown">Something went wrong</string>
+    
+    <!-- Download Status -->
+    <string name="status_downloading">Downloading…</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_queued">Queued</string>
+    <string name="status_completed">Completed</string>
+    <string name="status_failed">Failed</string>
+</resources>
